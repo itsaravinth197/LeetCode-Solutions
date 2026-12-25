@@ -1,13 +1,13 @@
 class Solution {
-    public int findPeakElement(int[] nums) {int i,z=0, max=Integer.MIN_VALUE;
-     for(i=0;i<nums.length;i++)
-     {
-   if(nums[i]>max)
-   {
-   max=nums[i];
-   z=i;
-   }
-     }
-    return z;
-}
+    public int findPeakElement(int[] nums) {
+        int low=0;
+        int high=nums.length-1;
+        while(low<high)
+        {
+            int mid=low+(high-low)/2;
+            if(nums[mid]>nums[mid+1])high=mid;
+            else low=mid+1;
+        }
+        return low;
+    }
 }
