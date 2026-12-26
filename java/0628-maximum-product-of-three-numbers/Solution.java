@@ -1,9 +1,7 @@
 class Solution {
     public int maximumProduct(int[] nums) {
-       int a=nums.length;
-       Arrays.sort(nums);
-       int op1=nums[a-1]*nums[a-2]*nums[a-3];
-       int op2=nums[0]*nums[1]*nums[a-1];
-       return Math.max(op1,op2);
+        Arrays.sort(nums);
+        int n=nums.length;
+        return Math.max(nums[n-1]*nums[n-2]*nums[n-3],nums[0]*nums[1]*nums[n-1]);
     }
 }
