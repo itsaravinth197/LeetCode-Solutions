@@ -1,5 +1,5 @@
 class Solution {int min,max;
-    int gcd(int a,int b)  
+    public int gcd(int a,int b)  
     {
         if(b==0)
         return a;
